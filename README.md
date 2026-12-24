@@ -4,6 +4,13 @@ A patch for the GameCube game that turns the camera with the C-stick in the
 field. The C-stick still works as before in menus. **Options > Camera
 Sensitivity** sets the turning speed.
 
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=5_AZUwOjOJw" target="_blank">
+    <img src="https://youtube.com" alt="Phantasy Star Online: Plus - C-Stick Camera Mod (Youtube)" width="600" />
+  </a>
+</p>
+
+
 ## You need
 
 - Your own disc image of the USA v1.02 game (`GPOE8P`, Rev 2), as an unmodified
